@@ -1,1 +1,2 @@
-# msmp-expenses
+# MSMP Expenses
+Upload these files to the root of the GitHub repository. Enable Pages from main / root. Enter the rotated ACCESS_KEY only in the app; never commit it. The key is held in memory until reload. The API uses text/plain POST to avoid CORS preflight; actual Google redirect/CORS behavior must be tested in browser. OCR uses Tesseract.js CDN and language downloads, processes images locally, and uses heuristic US date/amount parsing. Review all fields. Images are resized to JPEG before saving. Drive links require Drive permissions. Shared key is not individual authentication. No offline support, editing or duplicate detection. Test with a non-sensitive receipt first.
